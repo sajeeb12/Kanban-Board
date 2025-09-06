@@ -1,0 +1,50 @@
+{
+    "boards": [
+      { "id": "b1", "title": "Project Alpha" },
+      { "id": "b2", "title": "Personal Tasks" }
+    ],
+    "lists": [
+      { "id": "l1", "title": "To Do", "boardId": "b1" },
+      { "id": "l2", "title": "In Progress", "boardId": "b1" },
+      { "id": "l3", "title": "Done", "boardId": "b1" },
+      { "id": "l4", "title": "Backlog", "boardId": "b2" }
+    ],
+    "cards": [
+      {
+        "id": "c1",
+        "title": "Setup Angular Project",
+        "description": "Initialize Angular with routing and Tailwind",
+        "status": "todo",
+        "listId": "l1"
+      },
+      {
+        "id": "c2",
+        "title": "Create Login Page",
+        "description": "Design login UI with validation",
+        "status": "todo",
+        "listId": "l1"
+      },
+      {
+        "id": "c3",
+        "title": "API Integration",
+        "description": "Connect Angular with fake JSON server",
+        "status": "in-progress",
+        "listId": "l2"
+      },
+      {
+        "id": "c4",
+        "title": "Setup Git Flow",
+        "description": "Create develop and feature branches",
+        "status": "done",
+        "listId": "l3"
+      },
+      {
+        "id": "c5",
+        "title": "Read Angular Docs",
+        "description": "Study Angular signals and directives",
+        "status": "todo",
+        "listId": "l4"
+      }
+    ]
+  }
+  
